@@ -28,12 +28,12 @@
     "@types/html-minifier-terser": "^7.0.2",
     "@types/node": "^25.9.1",
     "esbuild": "^0.28.1",
-    "eslint": "^10.8.0",
+    "eslint": "^10.16.0",
     "globals": "^16.3.0",
     "html-minifier-terser": "^7.2.0",
     "http-server": "^14.1.1",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.60.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
